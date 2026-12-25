@@ -1,6 +1,7 @@
 .{
     .name = .zutils,
     .version = "1.0.0",
+    .fingerprint = 0x895623f2bc4590dd,
     .paths = .{
         "build.zig",
         "build.zig.zon",
