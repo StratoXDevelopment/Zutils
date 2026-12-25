@@ -50,7 +50,7 @@ pub fn main(init: std.process.Init) !void {
 ## Installation
 
 ```bash
-zig fetch --save git+https://github.com/YOUR_USERNAME/Zutils
+zig fetch --save git+https://github.com/StratoXDevelopment/Zutils
 ```
 
 ## Requirements
